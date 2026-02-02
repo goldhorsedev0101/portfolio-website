@@ -2,7 +2,7 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
-import { FaPaperPlane } from 'react-icons/fa';
+import { FaPaperPlane, FaEnvelope, FaPhone, FaMapMarkerAlt } from 'react-icons/fa';
 import { useScrollSection } from '@/hooks/use-scroll-section';
 
 interface FormData {
@@ -87,6 +87,36 @@ const Contact = () => {
               </CardTitle>
             </CardHeader>
             <CardContent>
+              {/* Contact Information */}
+              <div className="mb-8 pb-8 border-b border-border">
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  <div className="flex items-center gap-3">
+                    <FaEnvelope className="text-primary text-xl" />
+                    <div>
+                      <p className="text-sm text-foreground/70">Email</p>
+                      <a href="mailto:michaelhassan.in@gmail.com" className="text-foreground hover:text-primary transition-colors">
+                        michaelhassan.in@gmail.com
+                      </a>
+                    </div>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <FaPhone className="text-primary text-xl" />
+                    <div>
+                      <p className="text-sm text-foreground/70">Phone</p>
+                      <a href="tel:+14146788770" className="text-foreground hover:text-primary transition-colors">
+                        +1 (414) 678-8770
+                      </a>
+                    </div>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <FaMapMarkerAlt className="text-primary text-xl" />
+                    <div>
+                      <p className="text-sm text-foreground/70">Location</p>
+                      <p className="text-foreground">New York, United States</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
               <form onSubmit={handleSubmit} className="space-y-6">
                 {/* Name Field */}
                 <div className="space-y-2">

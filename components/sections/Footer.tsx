@@ -9,8 +9,8 @@ const Footer: React.FC = () => {
   const isMobile = useMediaQuery('(max-width: 768px)');
 
   const socialLinks = [
-    { icon: FaLinkedin, href: 'https://linkedin.com/in/slava-smolnicov-in' },
-    { icon: FaEnvelope, href: 'mailto:veaceslavsmolnicov.in@gmail.com' },
+    { icon: FaLinkedin, href: 'https://linkedin.com/in/michael-hassan-b84b233a9' },
+    { icon: FaEnvelope, href: 'mailto:michaelhassan.in@gmail.com' },
   ];
 
   return (
@@ -47,7 +47,7 @@ const Footer: React.FC = () => {
           <p className="text-lg font-mono">
             Designed & Built by{' '}
             <span className="text-primary font-bold">
-              Veaceslav Smolnicov
+              Michael Hassan
             </span>{' '}
             <span className="animate-pulse inline-block"></span>
           </p>

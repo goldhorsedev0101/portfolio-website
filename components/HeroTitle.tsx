@@ -8,8 +8,8 @@ const HeroTitle = () => (
     transition={{ duration: 0.8 }}
     className="text-center mt-12 mb-8"
   >
-    <h1 className="text-4xl md:text-6xl font-bold mb-4 text-primary">Veaceslav Smolnicov</h1>
-    <h2 className="text-xl md:text-2xl text-foreground">Software Engineer</h2>
+    <h1 className="text-4xl md:text-6xl font-bold mb-4 text-primary">Michael Hassan</h1>
+    <h2 className="text-xl md:text-2xl text-foreground">Senior AI Fullstack Developer</h2>
   </motion.div>
 );
 

@@ -10,8 +10,8 @@ import Footer from "@/components/sections/Footer";
 import { Analytics } from "@vercel/analytics/react"
 
 export const metadata = {
-  title: "Veaceslav Smolnicov",
-  description: "Software Engineer with 7+ years of experience delivering scalable web and mobile applications across fintech, edtech, SaaS, and AI-driven platforms.",
+  title: "Michael Hassan",
+  description: "Senior AI Full-Stack Engineer with 7+ years of experience building modern web, mobile, and AI-driven platforms. Specialized in Javascript-based frontend architectures and backend systems built with NestJS, Node.js, and Python.",
 };
 
 const navItems = [
@@ -56,12 +56,12 @@ export default function RootLayout({
           sizes="32x32"
           href="./favicon-32x32.png"
         />
-        <meta property="og:title" content="Veaceslav Smolnicov - Software Engineer" />
+        <meta property="og:title" content="Michael Hassan - Senior AI Fullstack Developer" />
         <meta
           property="og:description"
-          content="Software Engineer with 7+ years of experience delivering scalable web and mobile applications across fintech, edtech, SaaS, and AI-driven platforms."
+          content="Senior AI Full-Stack Engineer with 7+ years of experience building modern web, mobile, and AI-driven platforms. Specialized in Javascript-based frontend architectures and backend systems built with NestJS, Node.js, and Python."
         />
-        <meta property="og:url" content="https://veaceslavsmolnicov.dev" />
+        <meta property="og:url" content="https://michaelhassan.dev" />
         <meta
           property="og:image"
           content="https://krishnakumar.dev/pics/web_screenshot.png"

@@ -1,6 +1,6 @@
 // data/workExperience.ts
 import { FaBriefcase, FaPython, FaDatabase, FaAws, FaReact, FaCode, FaServer } from 'react-icons/fa';
-import { SiTypescript, SiNestjs, SiPostgresql, SiGraphql, SiNextdotjs, SiDocker, SiGithubactions } from 'react-icons/si';
+import { SiTypescript, SiNestjs, SiPostgresql, SiGraphql, SiNextdotjs, SiDocker, SiGithubactions, SiVuedotjs, SiDjango, SiMongodb } from 'react-icons/si';
 import React from 'react';
 
 export interface Skill {
@@ -21,74 +21,82 @@ export interface WorkExperience {
 
 export const workExperiences: WorkExperience[] = [
   {
-    company: "ExpandX",
-    position: "Software Engineer",
-    duration: "01/2024 – Present",
-    location: "Remote",
-    year: 2024,
+    company: "HatchWorks AI",
+    position: "Senior AI Fullstack Developer",
+    duration: "Jan 2022 – Jan 2026",
+    location: "Atlanta, GA, USA",
+    year: 2022,
     description: [
-      "Constructed web applications handling 9,000 concurrent users via React and TypeScript; optimized code, reducing latency during peak usage by 1.5 seconds, and improved end-user experience for high-value customers.",
-      "Delivered real-time analytics dashboards with React and TypeScript, eliminating 40% of manual KPI reporting and accelerating data-driven decisions.",
-      "Designed scalable backend services with Node.js, PostgreSQL, REST, and GraphQL, improving average response times by 30% while lowering query costs.",
-      "Connected 6+ external platforms including CRM, email automation, and analytics systems, shortening campaign execution cycles by 35%.",
-      "Provisioned serverless and containerized workloads on AWS (Lambda, ECS, S3), enabling elastic scaling with minimal operational overhead.",
+      "Developed full‑stack web and AI‑integrated applications serving 10,000+ concurrent users, improving system responsiveness and scalability by 30%.",
+      "Built and integrated AI‑powered features including predictive analytics modules and intelligent automation systems, enhancing operational efficiency and decision-making speed by 35%.",
+      "Designed and maintained backend services and RESTful APIs using Node.js and Python, reducing average data processing time by 25% while ensuring secure and reliable workflows.",
+      "Optimized data pipelines and prepared datasets for AI models, increasing model accuracy by 20% and reducing training time by 40%.",
+      "Collaborated in agile teams with designers, product managers, and QA engineers to deliver AI-enabled solutions, cutting project delivery cycles by 15% on average.",
+      "Contributed to architecture planning and deployment strategies for enterprise AI applications, improving system scalability and reducing runtime errors by 30%.",
     ],
     skills: [
       { name: "React", icon: FaReact },
+      { name: "Vue.js", icon: SiVuedotjs },
       { name: "TypeScript", icon: SiTypescript },
-      { name: "Node.js", icon: FaServer },
-      { name: "PostgreSQL", icon: SiPostgresql },
-      { name: "GraphQL", icon: SiGraphql },
-      { name: "AWS", icon: FaAws },
-      { name: "GitHub Actions", icon: SiGithubactions },
-    ],
-    logo: "https://expandx.com/",
-  },
-  {
-    company: "Temy",
-    position: "Full Stack Developer",
-    duration: "02/2021 – 11/2023",
-    location: "Remote",
-    year: 2021,
-    description: [
-      "Introduced Next.js server-side rendering, cutting first-page load times by 45% and strengthening organic search visibility.",
-      "Established secure API layers using JWT, OAuth2, and role-based access controls, safeguarding all authenticated workflows.",
-      "Engineered distributed transaction pipelines processing thousands of monthly payments via Stripe, PayPal, Plaid, and Payoneer.",
-      "Activated real-time notifications and live updates using WebSockets, raising user engagement by 25%.",
-      "Reinforced system stability through comprehensive unit and integration coverage, reducing production defects by 30%.",
-      "Containerized applications and coordinated CI/CD execution with Docker and GitLab pipelines, accelerating release cadence by 40%."
-    ],
-    skills: [
-      { name: "Next.js", icon: SiNextdotjs },
-      { name: "React", icon: FaReact },
-      { name: "TypeScript", icon: SiTypescript },
-      { name: "Node.js", icon: FaServer },
-      { name: "Docker", icon: SiDocker },
-      { name: "JWT", icon: FaCode },
-    ],
-    logo: "https://www.temy.co/"
-  },
-  {
-    company: "CreativSoft",
-    position: "Software Developer",
-    duration: "12/2019 – 01/2021",
-    location: "Chisinau, Moldova",
-    year: 2019,
-    description: [
-      "Delivered web and mobile solutions for 10+ client engagements across education, enterprise, and healthcare domains.",
-      "Developed high-throughput backend systems managing millions of records with Node.js, Laravel, MySQL, and Redis.",
-      "Deployed authentication, multi-role authorization, and reporting capabilities adopted by hundreds of daily users.",
-      "Transformed legacy PHP and JavaScript systems into modern TypeScript-driven architectures, cutting maintenance overhead by 30%.",
-      "Crafted cross-platform mobile applications using React Native, maintaining full feature parity across Android and iOS.",
-      "Accelerated build and release operations via Jenkins-based pipelines, trimming release preparation time by 50%."
-    ],
-    skills: [
-      { name: "React Native", icon: FaReact },
       { name: "Node.js", icon: FaServer },
       { name: "Python", icon: FaPython },
-      { name: "MySQL", icon: FaDatabase },
-      { name: "TypeScript", icon: SiTypescript },
+      { name: "PostgreSQL", icon: SiPostgresql },
+      { name: "MongoDB", icon: SiMongodb },
+      { name: "AWS", icon: FaAws },
+      { name: "Docker", icon: SiDocker },
     ],
-    logo: "https://www.creativ-soft.com/"
+    logo: "https://hatchworks.com/",
+  },
+  {
+    company: "AppsChopper",
+    position: "AI Fullstack Developer",
+    duration: "Jul 2020 – Nov 2022",
+    location: "New York, USA",
+    year: 2020,
+    description: [
+      "Developed scalable web applications using ReactJS, Vue.js, Node.js, Django, and Python, supporting complex business logic and high-volume user interactions.",
+      "Designed and integrated AI-powered features including chatbots, cognitive computing modules, and predictive analytics pipelines, improving automation efficiency and user engagement by 30%.",
+      "Built backend services and RESTful APIs with Node.js and Django, ensuring secure data handling and real-time integration with AI models.",
+      "Connected AI modules to frontend applications, delivering dynamic dashboards and interactive user interfaces for data-driven insights.",
+      "Implemented SQL and NoSQL database solutions, optimizing query performance and reducing data retrieval times by 25%.",
+      "Participated in full software development lifecycle, from requirements gathering to deployment, increasing delivery speed of AI-enabled web solutions by 20%.",
+    ],
+    skills: [
+      { name: "React", icon: FaReact },
+      { name: "Vue.js", icon: SiVuedotjs },
+      { name: "TypeScript", icon: SiTypescript },
+      { name: "Node.js", icon: FaServer },
+      { name: "Django", icon: SiDjango },
+      { name: "Python", icon: FaPython },
+      { name: "PostgreSQL", icon: SiPostgresql },
+      { name: "MongoDB", icon: SiMongodb },
+    ],
+    logo: "https://www.appschopper.com/"
+  },
+  {
+    company: "Computools",
+    position: "Fullstack Developer",
+    duration: "Apr 2018 – June 2020",
+    location: "New York, USA",
+    year: 2018,
+    description: [
+      "Developed and maintained full‑stack web applications using Node.js, Python, and Django, delivering scalable solutions for clients in finance, healthcare, retail, and consumer services.",
+      "Implemented AI-driven features including predictive analytics, intelligent automation, and chatbot systems, enhancing decision-making and operational efficiency by 30%.",
+      "Designed and optimized backend APIs and services, ensuring high performance, reliability, and seamless integration with frontend applications.",
+      "Collaborated with product managers, designers, and QA teams in agile environments to deliver high-quality, client-focused software on time.",
+      "Ensured security and compliance across enterprise applications, maintaining data integrity and meeting industry standards.",
+      "Participated in architecture planning, development, testing, and deployment, contributing to the creation of maintainable and scalable software systems.",
+    ],
+    skills: [
+      { name: "React", icon: FaReact },
+      { name: "Vue.js", icon: SiVuedotjs },
+      { name: "TypeScript", icon: SiTypescript },
+      { name: "Node.js", icon: FaServer },
+      { name: "Django", icon: SiDjango },
+      { name: "Python", icon: FaPython },
+      { name: "PostgreSQL", icon: SiPostgresql },
+      { name: "MongoDB", icon: SiMongodb },
+    ],
+    logo: "https://computools.com/"
   }
 ];

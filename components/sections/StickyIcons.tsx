@@ -15,7 +15,7 @@ const StickyIcons: React.FC = () => {
   const isLargeScreen = useMediaQuery('(min-width: 768px)');
 
   const socialLinks: IconLinkProps[] = [
-    { icon: FaLinkedin, href: 'https://linkedin.com/in/slava-smolnicov-in' },
+    { icon: FaLinkedin, href: 'https://linkedin.com/in/michael-hassan-b84b233a9' },
   ];
 
   useEffect(() => {
@@ -72,10 +72,10 @@ const StickyIcons: React.FC = () => {
           animate={contentControls}
         >
           <a
-            href="mailto:veaceslavsmolnicov.in@gmail.com"
+            href="mailto:michaelhassan.in@gmail.com"
             className="text-foreground hover:text-primary transition-colors duration-200 pb-2"
           >
-            veaceslavsmolnicov.in@gmail.com
+            michaelhassan.in@gmail.com
           </a>
         </motion.div>
         <motion.div 

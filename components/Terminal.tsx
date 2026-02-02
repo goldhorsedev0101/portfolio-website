@@ -17,14 +17,14 @@ const Terminal = () => {
 
   const codeLines: CodeLines = useMemo(() => ({
     python: [
-      'print("Hello, World! 👋 I\'m Veaceslav Smolnicov")',
-      'print("Based in Moldoba")',
-      'print("From Data to Code: Software Engineer with 7+ years of experience delivering scalable web and mobile applications across fintech, edtech, SaaS, and Al-driven platforms. Proven ability to support systems used by tens of thousands of users, optimize application performance by 30-45%, and build data-intensive dashboards and APIs handling millions of records. Strong background in React, React Native, TypeScript, Node.js, Express, and Python, with hands-on experience deploying cloud-native solutions on AWS and GCP. Focused on building maintainable, high-throughput systems that balance performance, reliability, and long-term scalability.")'
+      'print("Hello, World! 👋 I\'m Michael Hassan")',
+      'print("Based in New York, United States")',
+      'print("Senior AI Full-Stack Engineer with 7+ years of experience building modern web, mobile, and AI-driven platforms. Specialized in Javascript-based frontend architectures and backend systems built with NestJS, Node.js, and Python. Proven track record delivering AI-enabled products including intelligent assistants, automation pipelines, and data-driven services integrated with OpenAI and LangChain.")'
     ],
     javascript: [
-      'console.log("Hello, World! 👋 I\'m Veaceslav Smolnicov");',
-      'console.log("Based in Moldoba");',
-      'console.log("From Data to Code: Software Engineer with 7+ years of experience delivering scalable web and mobile applications across fintech, edtech, SaaS, and Al-driven platforms. Proven ability to support systems used by tens of thousands of users, optimize application performance by 30-45%, and build data-intensive dashboards and APIs handling millions of records. Strong background in React, React Native, TypeScript, Node.js, Express, and Python, with hands-on experience deploying cloud-native solutions on AWS and GCP. Focused on building maintainable, high-throughput systems that balance performance, reliability, and long-term scalability.");'
+      'console.log("Hello, World! 👋 I\'m Michael Hassan");',
+      'console.log("Based in New York, United States");',
+      'console.log("Senior AI Full-Stack Engineer with 7+ years of experience building modern web, mobile, and AI-driven platforms. Specialized in Javascript-based frontend architectures and backend systems built with NestJS, Node.js, and Python. Proven track record delivering AI-enabled products including intelligent assistants, automation pipelines, and data-driven services integrated with OpenAI and LangChain.");'
     ]
   }), []);
 

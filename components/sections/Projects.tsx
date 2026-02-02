@@ -19,7 +19,7 @@ const Projects: React.FC = () => {
       >
         Projects
       </motion.h2>
-      <div className="flex flex-col gap-8 max-w-6xl mx-auto px-4">
+      <div className="flex flex-col gap-8 max-w-8xl mx-auto px-4">
         {projects.map((project, index) => (
           <motion.div
             key={project.id}
